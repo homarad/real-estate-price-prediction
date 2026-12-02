@@ -36,6 +36,6 @@ Python · pandas · NumPy · scikit-learn · XGBoost · Matplotlib · Seaborn ·
 ```
 real-estate-price-prediction/
 ├── real-estate-price-prediction.ipynb
-├── Requirements.txt
+├── requirements.txt
 └── README.md
 ```
